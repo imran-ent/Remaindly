@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Remaidly",
+    "slug": "remaidly",
+    "scheme": "remaidly",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.remaidly.app",
+      "infoPlist": {
+        "UIUserInterfaceStyle": "Automatic"
+      }
+    },
+    "android": {
+      "package": "com.remaidly.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "color": "#10B981"
+        }
+      ],
+      "expo-sqlite"
+    ]
+  }
+}
